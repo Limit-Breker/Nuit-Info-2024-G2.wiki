@@ -1,6 +1,6 @@
 Wiki pour les informations utiles du projet
 
-## Dépendances
+## Dépendances
 
 ### Poetry
 Sur :
