@@ -1,12 +1,12 @@
 ## Installation & Paramétrages
 
-### Requière pipx :
+### Requière pipx
 
 ```bash
 sudo apt-get install pipx
 ```
 
-### Installation :
+### Installation
 
 *Installation faites par utilisateur* (donc à faire en temps que user simple)
 
@@ -14,7 +14,7 @@ sudo apt-get install pipx
 pipx install poetry
 ```
 
-### Paramètres utiles :
+### Paramètres utiles
 
 - Environnement dans le projet :
 
@@ -33,7 +33,7 @@ poetry config warnings.export false
 poetry export --without-hashes --format=requirements.txt > requirements.txt
 ```
 
-##  Commandes :
+##  Commandes
 
 - Installation des dépendances/création de l’environnement
 
